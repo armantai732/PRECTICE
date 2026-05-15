@@ -1,0 +1,218 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Nike Air Max",
+      "price": 2999,
+      "category": "Shoes",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/e/g/b/9-white-top-sportcasual-shoe-9-laxyash-white-original-imahcfadngbb8syb.jpeg?q=70"
+    },
+    {
+      "id": 2,
+      "title": "Adidas Ultraboost",
+      "price": 3499,
+      "category": "Shoes",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/t/s/i/8-123-8-jak-alis-black-original-imahga3mn7bzfvch.jpeg?q=70"
+    },
+    {
+      "id": 3,
+      "title": "Puma Sports Shoes",
+      "price": 2599,
+      "category": "Shoes",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/k/b/o/6-sneaker-6-echor-white-green-resized-2-original-imahf9phg7hdhrhf.jpeg?q=70"
+    },
+    {
+      "id": 4,
+      "title": "Levi's Denim Jacket",
+      "price": 1999,
+      "category": "Clothing",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/jacket/y/p/q/l-1-no-005pn-0000-levi-s-original-imahgv53hcgzvhu8.jpeg?q=70"
+    },
+    {
+      "id": 5,
+      "title": "H&M Hoodie",
+      "price": 1499,
+      "category": "Clothing",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/sweatshirt/7/w/x/xl-ss-2009-white-void-vogue-original-imahfyyaa7gshbze.jpeg?q=70"
+    },
+    {
+      "id": 6,
+      "title": "Zara T-Shirt",
+      "price": 999,
+      "category": "Clothing",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/v/x/i/l-men-zara-tshirts-green-sfclick-original-imaheqrcnyvmgray.jpeg?q=70"
+    },
+    {
+      "id": 7,
+      "title": "Apple iPhone 14",
+      "price": 79999,
+      "category": "Electronics",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/m/o/b/-original-imaghx9qkugtbfrn.jpeg?q=70"
+    },
+    {
+      "id": 8,
+      "title": "Samsung Galaxy S23",
+      "price": 74999,
+      "category": "Electronics",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/t/0/g/-original-imah4zp7fvqp8wev.jpeg?q=70"
+    },
+    {
+      "id": 9,
+      "title": "Sony Headphones",
+      "price": 5999,
+      "category": "Electronics",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/headphone/m/c/v/wh-ult900n-sony-original-imahf82ahfgazhbz.jpeg?q=70"
+    },
+    {
+      "id": 10,
+      "title": "HP Laptop",
+      "price": 55999,
+      "category": "Electronics",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/computer/t/v/8/-original-imahg5fxfpvjasap.jpeg?q=70"
+    },
+
+    {
+      "id": 11,
+      "title": "Dell Inspiron",
+      "price": 48999,
+      "category": "Electronics",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/computer/t/6/z/-original-imahg5fteqgu5yfe.jpeg?q=70"
+    },
+    {
+      "id": 12,
+      "title": "Boat Smartwatch",
+      "price": 2999,
+      "category": "Accessories",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/smartwatch/m/d/c/-original-imagyxxfcsnsw8zz.jpeg?q=70"
+    },
+    {
+      "id": 13,
+      "title": "Fossil Watch",
+      "price": 6999,
+      "category": "Accessories",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/watch/b/j/e/-original-imahj9saz4prc2ra.jpeg?q=70"
+    },
+    {
+      "id": 14,
+      "title": "RayBan Sunglasses",
+      "price": 4999,
+      "category": "Accessories",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/sunglass/l/y/3/-original-imahggez8uhygg6h.jpeg?q=70"
+    },
+    {
+      "id": 15,
+      "title": "Gucci Perfume",
+      "price": 8999,
+      "category": "Beauty",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/c/f/o/-original-imahg3rwgzzsdw23.jpeg?q=70"
+    },
+
+    {
+      "id": 16,
+      "title": "Lakme Lipstick",
+      "price": 599,
+      "category": "Beauty",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/lipstick/e/f/j/-original-imagz7uetwk3d2c5.jpeg?q=70"
+    },
+    {
+      "id": 17,
+      "title": "L'Oreal Shampoo",
+      "price": 399,
+      "category": "Beauty",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shampoo/e/h/d/-original-imahg3g2va8gkcz7.jpeg?q=70"
+    },
+    {
+      "id": 18,
+      "title": "Wooden Dining Table",
+      "price": 15999,
+      "category": "Furniture",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/dining-set/m/m/k/114-cream-57-0-rosewood-sheesham-12-rectangle-43-86-12-76-4-original-imahh9hy2s4umycy.jpeg?q=70"
+    },
+    {
+      "id": 19,
+      "title": "Office Chair",
+      "price": 4999,
+      "category": "Furniture",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/office-study-chair/s/l/s/1-microfiber-46-c104-cellbell-89-original-imahkbvg5jmhpyft.jpeg?q=70"
+    },
+    {
+      "id": 20,
+      "title": "King Size Bed",
+      "price": 25999,
+      "category": "Furniture",
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/bed/5/z/x/queen-205-cream-no-158-rosewood-sheesham-yes-100-wj-cus-bed-q-original-imahdwph3gyp8pn5.jpeg?q=70"
+    },
+
+    {
+      "id": 21,
+      "title": "Canon DSLR Camera",
+      "price": 45999,
+      "category": "Electronics",
+      "image": "https://rukminim2.flixcart.com/image/312/312/kk01pjk0/dslr-camera/f/v/o/eos-1500d-canon-original-imafzfugydh2mjgf.jpeg?q=70"
+    },
+    {
+      "id": 22,
+      "title": "Gaming Keyboard",
+      "price": 2999,
+      "category": "Electronics",
+      "image": "https://gaming.example.com/keyboard.png"
+    },
+    {
+      "id": 23,
+      "title": "Gaming Mouse",
+      "price": 1999,
+      "category": "Electronics",
+      "image": "https://gaming.example.com/mouse.png"
+    },
+    {
+      "id": 24,
+      "title": "Bluetooth Speaker",
+      "price": 2499,
+      "category": "Electronics",
+      "image": "https://audio.example.com/speaker.png"
+    },
+    {
+      "id": 25,
+      "title": "Backpack",
+      "price": 1499,
+      "category": "Accessories",
+      "image": "https://bags.example.com/backpack.png"
+    },
+
+    {
+      "id": 26,
+      "title": "Travel Trolley",
+      "price": 3999,
+      "category": "Accessories",
+      "image": "https://bags.example.com/trolley.png"
+    },
+    {
+      "id": 27,
+      "title": "Men's Formal Shirt",
+      "price": 1299,
+      "category": "Clothing",
+      "image": "https://clothes.example.com/formal-shirt.png"
+    },
+    {
+      "id": 28,
+      "title": "Women's Saree",
+      "price": 2499,
+      "category": "Clothing",
+      "image": "https://clothes.example.com/saree.png"
+    },
+    {
+      "id": 29,
+      "title": "Kids Toy Car",
+      "price": 799,
+      "category": "Toys",
+      "image": "https://toys.example.com/car.png"
+    },
+    {
+      "id": 30,
+      "title": "Study Lamp",
+      "price": 899,
+      "category": "Home",
+      "image": "https://home.example.com/lamp.png"
+    }
+  ]
+}
